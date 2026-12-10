@@ -33,11 +33,12 @@
 ### 待辦
 
 - [ ] 在桌面與手機瀏覽器實際遊玩並調校操控手感與 3D 效能
-- [ ] 加入引擎、輪胎與碰撞音效及可切換的音效設定
+- [x] 加入引擎、輪胎與碰撞音效及可切換的音效設定（Web Audio 合成，可保存開關偏好）
 - [ ] 擴充賽道、車輛與難度選項
 - [ ] 加入最佳圈速與本機排行榜
 
 ## 發布方式
 
 推送到 `main` 分支會觸發 `.github/workflows/pages.yml`，透過 GitHub Pages artifact 部署靜態網站。首次發布需在 GitHub 專案設定中將 Pages Source 設為 **GitHub Actions**。
+
 
